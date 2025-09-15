@@ -1,0 +1,5 @@
+com\distributed\order\entity\Order.class
+com\distributed\order\PaymentServiceApplication.class
+com\distributed\order\repository\OrderRepository.class
+com\distributed\order\service\PaymentService.class
+com\distributed\order\entity\OrderStatus.class

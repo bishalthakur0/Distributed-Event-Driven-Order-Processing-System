@@ -1,0 +1,6 @@
+com\distributed\order\entity\Order.class
+com\distributed\order\controller\OrderController.class
+com\distributed\order\OrderServiceApplication.class
+com\distributed\order\repository\OrderRepository.class
+com\distributed\order\entity\OrderStatus.class
+com\distributed\order\service\OrderService.class

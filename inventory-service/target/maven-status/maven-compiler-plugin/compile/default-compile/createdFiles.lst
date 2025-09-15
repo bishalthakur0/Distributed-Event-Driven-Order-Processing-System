@@ -1,0 +1,4 @@
+com\distributed\order\repository\InventoryRepository.class
+com\distributed\order\service\InventoryService.class
+com\distributed\order\entity\Inventory.class
+com\distributed\order\InventoryServiceApplication.class
